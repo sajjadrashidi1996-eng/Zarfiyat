@@ -1,0 +1,2 @@
+Demo listing images are real photographs collected for prototype UI demonstration. See IMAGE_SOURCES.md.
+For a production/commercial release, replace them with seller-owned or properly licensed photographs.
